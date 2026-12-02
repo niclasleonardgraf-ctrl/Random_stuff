@@ -1,6 +1,6 @@
 # TVDU — Your Supernatural Journey, hunters who remember you, and Klaus's hybrid army (proposal)
 
-Status: **proposal for the user, the lead designer** (D50). Written 2026-12-02 from master `5d6fd93` (D1–D439), read-only: nothing here was run in a game. It designs three things the user asked for: a **chapter system with storylines** titled **"Your Supernatural Journey"**, **hunters who remember you** (a nemesis system), and **the Original hybrid's army**. Companion to `long-term-goals-spec.md` (age milestones, lines and packs, trust with canon characters), which this spec uses. Every open point is a **USER TO DECIDE** with a ★ recommendation, collected in §6.
+Status: **proposal for the user, the lead designer** (D50). Written 2026-12-02 from master `5d6fd93` (D1–D439), read-only: nothing here was run in a game. It designs three things the user asked for: a **chapter system with storylines** titled **"Your Supernatural Journey"**, **hunters who remember you** (a nemesis system), and **the Original hybrid's army**. Companion to `long-term-goals-spec.md` (age milestones, lines and packs, trust with canon characters), which this spec uses. Every open point is a **USER TO DECIDE** with a ★ recommendation, collected in §7.
 
 ## How to read this
 - **[Dn]**: a binding decision in `docs/DECISIONS.md`. **[Canon]** claims cite episodes and trace to the lore bible (L01 = `01-tvd-storyline-s1-s4.md`, L04 = `04-vampires.md`, L05 = `05-werewolves-hybrids-tribrids.md`, L10 = `10-places-families-chronology.md`). **[Adaptation]**: a gameplay invention, the user's call.
@@ -180,7 +180,72 @@ White oak on the sire (the whole army dies) · hunters who come in numbers (§2.
 
 ---
 
-## 4. Fit with D436 (finish the first mod first)
+## 4. World consequences: memory, damage, time
+
+The user asked for real consequences, including burning down houses and districts, and asked what happens after a respawn (*"if you die you just respawn and then? The city still is burned down? … will it rebuild will they keep hunting you if yes till when?"*). Answers so far, to record:
+
+| Proposed | Rule |
+|---|---|
+| **D443** | **Mystic Falls and New Orleans always rebuild after damage, because they are unique** (the user: *"Mystix falls and New Orleans get rebuilt cos there unique"*). Every player must still be able to find and use them [D65]. Applies when those sites are built (paused by D436). |
+| **D444** (pending WC-105) | **What a true death resets** (§4.3): the user proposed *"Log gets reset on true death … unless you are a human"*; Claude recommends archiving it as a "Past life" instead of deleting it. |
+
+### 4.1 One model for every consequence
+So that the mod doesn't grow a separate rule for each act, every consequence is one of three things:
+
+| Part | Question it answers | Uses |
+|---|---|---|
+| **Memory** | Who knows what you did? | Witnesses, rumours, hunters (§2), NPC trust (long-term spec C), region heat (§4.6) |
+| **Damage** | What is broken in the world? | Burned houses and districts, dead villagers, an emptied village |
+| **Time** | How does it heal or fade? | Rebuilding (§4.4), heat sinking, a hunter's trail going cold (§4.5) |
+
+Fire, killings, hunters and rumours are not separate systems; each writes to Memory and Damage, and Time works on both.
+
+### 4.2 Consequences belong to the person, not the body
+
+| What happens | The world's reaction |
+|---|---|
+| A **human** dies | Normal Minecraft respawn: the same person. Everything continues (Log, chapters, hunters, heat). Dying is never a free way to wipe your crimes. |
+| A supernatural's **death that is not a true death** | The same person; everything continues. |
+| A supernatural's **true death** (respawn as human, D21) | **The world believes you're dead**: Memory is cleared for you (§4.3). **Damage stays**: what you burned is still burned. A new life in a world that still carries the old one's scars. |
+
+### 4.3 What a true death resets (supernaturals only)
+
+| | On a true death |
+|---|---|
+| **Log** | ★ Archived as a closed, read-only **"Past life"** chapter; a new Log starts **[WC-105]** |
+| **Chapters** | Open supernatural chapters close as *Unfinished* (kept in the Past life); human chapters already done stay done |
+| **Knowledge pages** | Kept: a player can't be made to forget what they know |
+| **Hunters' grudges, rumours, NPC trust, region heat tied to you** | Cleared: "He's dead. It's over." |
+| **Age, maturity, power** | As decided: lost [D21]; Casual keeps half [D110] |
+| **Burned buildings, dead villagers, scars** | Stay; they heal only with Time (§4.4) |
+
+### 4.4 Fire, ruins and rebuilding
+1. **The fire.** Houses and districts burn; villagers in them die. Each victim gets a name in the Log, and survivors flee to the nearest village carrying the rumour. Fire kills vampires too *(TVD 1x14; L04)*, so burning a town as a vampire is a gamble.
+2. **Ruins (first days).** Ash and burned houses stay; the village is empty or afraid, invites no one in and offers no trades.
+3. **Rebuilding [WC-101].** Survivors return and rebuild house by house from a memory of what stood there (the village's layout is recorded when it generates), with scaffolding you can watch go up.
+4. **The dead stay dead.** New families move in later; the village is never quite the same. A burned field or a memorial may remain.
+5. **Unique sites** (Mystic Falls, New Orleans) **always rebuild** [D443]. Places that are canon ruins already (Fell's Church, whose ruins still stand in the present, *TVD 1x09–1x14*) stay ruins.
+
+### 4.5 When does a hunter stop?
+A grudge ends only by:
+- **The hunter's death.** Their household may send one more avenger, but the chain is capped **[WC-102]**.
+- **Your true death** (§4.3).
+- **Peace** through a deed (HN-105).
+- **Forgetting by compulsion**, while they're off vervain.
+- **A cold trail [WC-103]**: stay out of their region long enough and the grudge goes cold. It's **not forgotten**: come back, be seen, and it can wake again.
+
+### 4.6 Region heat (a wanted level)
+Each region keeps a fear level built from killings, fire and witnesses. High heat brings vervain in the water [D78], locked doors, no invitations and more hunters. It **sinks slowly** unless fed, so a player can come back from a dark period.
+
+### 4.7 Other players' builds [WC-104]
+D433 forbids griefing tools against other players' builds. Burning NPC villages and districts fits; burning player houses would be griefing on most servers, so it is the user's call.
+
+### 4.8 Fit with D436
+Decide the hunters' end rules (§4.5) now, since the hunters need them; build fire, ruins, rebuilding and region heat after the first mod. The true-death resets (§4.3) can come with the Journey, since true death already exists.
+
+---
+
+## 5. Fit with D436 (finish the first mod first)
 
 | Part | First mod | Later |
 |---|---|---|
@@ -192,7 +257,7 @@ White oak on the sire (the whole army dies) · hunters who come in numbers (§2.
 
 ---
 
-## 5. Claude decides (engineering, D50)
+## 6. Claude decides (engineering, D50)
 Shown for transparency; the user can still object.
 - **Chapters are data** (JSON in the mod's data folder, like vanilla advancements but in TVDU's own system, D440): steps, triggers, conditions (path, species, birthright woken), rewards, unlocks. Writing a chapter is content work, not code.
 - **Triggers** come from events that already exist: `FeedTargetEvent`, `VampireActEvent`, `WerewolfActEvent`, `ChangeRewardEvent`, `TrueFaceEvent`, `LineDeathEvent`, witness events, items obtained, places reached, moon phases. The engine lives in core; species mods only post events (no cross-imports).
@@ -203,7 +268,7 @@ Shown for transparency; the user can still object.
 
 ---
 
-## 6. All choices (★ = recommendation)
+## 7. All choices (★ = recommendation)
 
 | ID | Question | ★ |
 |---|---|---|
@@ -227,3 +292,8 @@ Shown for transparency; the user can still object.
 | AR-103 | Restless without sire | Yes |
 | AR-104 | Others can free them | Yes, through changes |
 | AR-105 | Orders on player hybrids | Built pull only |
+| WC-101 | Ordinary villages rebuild in | About a week (· a few days · never) |
+| WC-102 | Avengers after a hunter dies | At most 2 generations (· 1 · no limit) |
+| WC-103 | A hunter's trail goes cold | After about 2 real weeks away; not forgotten (· never · after a fixed time, then forgotten) |
+| WC-104 | Burning other players' builds | NPC villages only; vanilla fire as the server allows (· a server setting, off by default · always) |
+| WC-105 | The Log on a true death | Archived as a "Past life" (· deleted, the user's first idea) |
