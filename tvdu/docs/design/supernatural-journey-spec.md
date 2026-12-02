@@ -1,6 +1,6 @@
 # TVDU — Your Supernatural Journey, hunters who remember you, and Klaus's hybrid army (proposal)
 
-Status: **proposal for the user, the lead designer** (D50). Written 2026-12-02 from master `5d6fd93` (D1–D439), read-only: nothing here was run in a game. It designs three things the user asked for: a **chapter system with storylines** titled **"Your Supernatural Journey"**, **hunters who remember you** (a nemesis system), and **the Original hybrid's army**. Companion to `long-term-goals-spec.md` (age milestones, lines and packs, trust with canon characters), which this spec uses. Every open point is a **USER TO DECIDE** with a ★ recommendation, collected in §8.
+Status: **proposal for the user, the lead designer** (D50). Written 2026-12-02 from master `5d6fd93` (D1–D439), read-only: nothing here was run in a game. It designs three things the user asked for: a **chapter system with storylines** titled **"Your Supernatural Journey"**, **hunters who remember you** (a nemesis system), and **the Original hybrid's army**. Companion to `long-term-goals-spec.md` (age milestones, lines and packs, trust with canon characters), which this spec uses. **Later decisions in `docs/handoff/claude-funny-shannon-g3bjaf.md` (D448–D451: everyone spawns human, the tribrid as a late storyline, the progression map, story previews) supersede this spec where they differ.** Every open point is a **USER TO DECIDE** with a ★ recommendation, collected in §8.
 
 ## How to read this
 - **[Dn]**: a binding decision in `docs/DECISIONS.md`. **[Canon]** claims cite episodes and trace to the lore bible (L01 = `01-tvd-storyline-s1-s4.md`, L04 = `04-vampires.md`, L05 = `05-werewolves-hybrids-tribrids.md`, L10 = `10-places-families-chronology.md`). **[Adaptation]**: a gameplay invention, the user's call.
@@ -39,7 +39,7 @@ The log is **private**: no other player sees it [D45]. Nothing in it names anoth
 - Each player has a **journey per path**: Human, Vampire, Werewolf, Hybrid, Original, Original hybrid. A chapter is a short story of 2–5 steps. Finishing a chapter unlocks the next ones; chapters can branch.
 - **Discovering things opens chapters.** Seeing a feeding, finding a drained body, tasting vervain, a first full moon, meeting Klaus: each can open a chapter on its own, whether or not the player was following anything.
 - **Changing species** closes the open chapters of the old path as *Unfinished* (kept in the Log) and opens Chapter 1 of the new path. Chapters about people (Klaus, Elena, a hunter) carry over.
-- **Hidden birthrights stay hidden** [D54]: no chapter mentions them before they wake. At most a vague line appears in the Log (*"You've been restless since the last full moon"*, if the user picks signs, M3b-101).
+- **Everyone starts human** [D448]: there are no hidden birthrights. Bloodlines (werewolf, witch, siphoner) are revealed by storylines, never assigned at join.
 - **Nothing is required** [D55, D442]. Ignoring every chapter is a valid way to play.
 
 ### 1.3 Freedom in practice (D442)
@@ -259,7 +259,7 @@ The user, 2026-12-02 (verbatim): *"Only through ur storylines you can become rll
 - **Solves** the first mod's blocker #1 (`first-mod-completion-gaps.md`: "Originals have no survival path"): the storyline **is** the survival path.
 - **Amends D438** (player Originals admin-made in the first mod) → **[ST-105]**.
 - **Amends D69/D97** (hybrid bloods "by any in-world means", hybrid-making from day one). The built hybrid chain works today without a storyline → **[ST-103]** keeps both rules true: the storyline opens by itself when the canon method starts, so force and theft still count as steps (D442), but nobody becomes a hybrid outside the chapter.
-- **Conflicts with D9** (tribrids are NPC-only: Hope is a tribrid by birth, and her vampire side is *Legacies*, which is excluded). Canon gives no method a player could follow → **[ST-104]**.
+- **Amends D9** (tribrids NPC-only): the user decided the tribrid is reachable as one of the very last storylines, later, not a priority [D449]. Canon gives no player method (Hope is born one; her vampire side is *Legacies*), so the route is an invention to design later (handoff report §4.4).
 - **Fits D43** (no unlock ladder for powers): gates here belong to storyline steps, not to powers.
 
 ### 5.2 How "strong enough" works **[ST-101]**
@@ -278,7 +278,7 @@ The user, 2026-12-02 (verbatim): *"Only through ur storylines you can become rll
 | Original hybrid | Vampire + Werewolf + Hybrid + Original |
 | Upgraded Original | Vampire + Original + Upgraded (1.2) |
 | Heretic | Vampire + Witch + Heretic (with the witches update) |
-| Tribrid | Per ST-104 |
+| Tribrid | Vampire + Werewolf + Witch + Tribrid (D449, later) |
 
 Human-only chapters are closed while you are supernatural; after a true death you are human again and they open again.
 
@@ -291,7 +291,7 @@ Human-only chapters are closed while you are supernatural; after a true death yo
 | **Original hybrid** (proposal, Klaus's own path) | A player **carrying the werewolf gene** becomes an Original through the spell. The wolf side is bound by a witch with a moonstone soaked in their blood *(TO 5x05)*. It is freed by the sacrifice at a full moon: a werewolf, a vampire, then the human doppelgänger, with a witch channelling the moon through the moonstone *(TVD 2x19–2x21; L05 §8)*. The player then changes, weak during the change *(TVD 2x21)* | No; this replaces the open "canon method" item for player Original hybrids (`first-mod-completion-gaps.md` §5) | First mod (D436 scope) |
 | **Heretic** | A siphoner dies with vampire blood and completes the transition *(TVD 6x18, 6x22, 7x03)* | No | Witches update |
 | **Upgraded Original** | A vampire drinks Lucien's serum and dies *(TO 3x17, 3x21–3x22)* | No | 1.2 |
-| **Tribrid** | By birth only (Hope) | — | ST-104 |
+| **Tribrid** | Canon: by birth only (Hope). TVDU: one of the last, hardest storylines, needing the witch and werewolf paths first [D449]; route invented later (handoff report §4.4) | No | Last |
 
 The Original hybrid storyline is a good endgame: it needs a hidden werewolf birthright, a long Original chapter, a witch, the moonstone, the doppelgänger and three sacrifices at a full moon. Other players can stop it during the change, which is the canon weak point *(TVD 2x19, 2x21)*.
 
@@ -302,7 +302,7 @@ You keep the chapters and their progress [D446]. A transformation you had finish
 - **[ST-101] How strength gates a step:** ★ *The challenge itself, a plain requirement only where canon implies one* · *A minimum age or maturity on every hard step* · *Both on every step*
 - **[ST-102] Becoming a kind again after a true death:** ★ *Repeat only the final steps* · *Repeat the whole storyline* · *Never again in that world*
 - **[ST-103] Hybrids and the storyline (D69/D97):** ★ *The storyline opens by itself when the canon method starts; force and theft count as steps* · *Klaus's blood can only be had inside the storyline*
-- **[ST-104] Tribrids (D9: NPC only, Legacies excluded):** ★ *Keep NPC only* · *A storyline exception for players (needs an invented method)*
+- **[ST-104] Tribrids:** decided by the user: a late, very hard storyline [D449]; the route is designed later.
 - **[ST-105] Originals in the first mod (D438: admin-made):** ★ *Build the Original storyline for the first mod; it is the survival path blocker #1 needs* · *Keep admin-made until the witches update*
 - **[ST-106] Players turned by a player sire** (a player Original hybrid's army, §3): ★ *Being turned opens the hybrid storyline at its "Sired" chapter* · *Only the NPC Klaus's storyline makes hybrids*
 
@@ -364,6 +364,6 @@ Shown for transparency; the user can still object.
 | ST-101 | How strength gates a step | The challenge itself; a plain requirement only where canon implies one |
 | ST-102 | Becoming a kind again after a true death | Repeat only the final steps |
 | ST-103 | Hybrids and the storyline (D69/D97) | The storyline opens when the canon method starts |
-| ST-104 | Tribrids (D9) | Keep NPC only |
+| ST-104 | Tribrids (D9) | Decided: late storyline [D449] |
 | ST-105 | Originals in the first mod (D438) | Build the Original storyline now |
 | ST-106 | Players turned by a player sire | Opens the hybrid storyline at "Sired" |
