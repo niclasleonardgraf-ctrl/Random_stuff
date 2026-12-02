@@ -1,6 +1,6 @@
 # TVDU — Your Supernatural Journey, hunters who remember you, and Klaus's hybrid army (proposal)
 
-Status: **proposal for the user, the lead designer** (D50). Written 2026-12-02 from master `5d6fd93` (D1–D439), read-only: nothing here was run in a game. It designs three things the user asked for: a **chapter system with storylines** titled **"Your Supernatural Journey"**, **hunters who remember you** (a nemesis system), and **the Original hybrid's army**. Companion to `long-term-goals-spec.md` (age milestones, lines and packs, trust with canon characters), which this spec uses. Every open point is a **USER TO DECIDE** with a ★ recommendation, collected in §7.
+Status: **proposal for the user, the lead designer** (D50). Written 2026-12-02 from master `5d6fd93` (D1–D439), read-only: nothing here was run in a game. It designs three things the user asked for: a **chapter system with storylines** titled **"Your Supernatural Journey"**, **hunters who remember you** (a nemesis system), and **the Original hybrid's army**. Companion to `long-term-goals-spec.md` (age milestones, lines and packs, trust with canon characters), which this spec uses. Every open point is a **USER TO DECIDE** with a ★ recommendation, collected in §8.
 
 ## How to read this
 - **[Dn]**: a binding decision in `docs/DECISIONS.md`. **[Canon]** claims cite episodes and trace to the lore bible (L01 = `01-tvd-storyline-s1-s4.md`, L04 = `04-vampires.md`, L05 = `05-werewolves-hybrids-tribrids.md`, L10 = `10-places-families-chronology.md`). **[Adaptation]**: a gameplay invention, the user's call.
@@ -213,7 +213,7 @@ Fire, killings, hunters and rumours are not separate systems; each writes to Mem
 | | On a true death |
 |---|---|
 | **Log** | ★ Archived as a closed, read-only **"Past life"** chapter; a new Log starts **[WC-105]** |
-| **Chapters** | Open supernatural chapters close as *Unfinished* (kept in the Past life); human chapters already done stay done |
+| **Chapters** | **Stay unlocked, with their progress** [D446]. You keep access, but you are human and weak again: chapters for another species wait until you are that species again, and hard steps wait until you are strong enough (§5) |
 | **Knowledge pages** | Kept: a player can't be made to forget what they know |
 | **Hunters' grudges, rumours, NPC trust, region heat tied to you** | Cleared: "He's dead. It's over." |
 | **Age, maturity, power** | As decided: lost [D21]; Casual keeps half [D110] |
@@ -245,19 +245,83 @@ Decide the hunters' end rules (§4.5) now, since the hunters need them; build fi
 
 ---
 
-## 5. Fit with D436 (finish the first mod first)
+## 5. Becoming stronger: storylines, strength and species
+
+The user, 2026-12-02 (verbatim): *"Only through ur storylines you can become rlly stronger like becoming an original, enhanced or upgraded original, hybrid, heretic or tribrid. Otherwise you can't rlly do that. So when you die as Supernatural you have access to the unlocked storylines yes but you lost ur levels you and days (ages). But In order to do these further storylines you need to be strong enough so if you were like doing storylines for long time you became very strong then you died you probably can't continue on ur storylines cos you are too weak. Also some storylines are simply not accessible while being human. Some only work form werewovoles or vampires or witches. Ofc being hybrid it gives you access to werewolf and vampire and heretics get witch and vampire etc."*
+
+| Proposed | Rule |
+|---|---|
+| **D445** | **The advanced kinds are reached only through storylines**: Original (in TVDU the "Alaric-like" Enhanced Original, D71), Upgraded Original, hybrid, Original hybrid, heretic (and tribrid, see ST-104). Each storyline is built from the kind's canon method [D4]. The basic kinds stay open without a storyline: anyone can be turned into a vampire, a werewolf gene can wake, a witch bloodline can awaken. |
+| **D446** | **A true death keeps your storylines but not your strength.** Unlocked chapters and their progress stay; age, maturity, experience and power are lost as decided [D21, D110]. Hard steps need strength, so a strong player who dies usually can't continue until they have grown strong again. |
+| **D447** | **Storylines belong to species.** Some chapters are only for humans, some only for vampires, werewolves or witches. A crossed kind gets the chapters of each kind it is made of (§5.3). |
+
+### 5.1 Amends, conflicts and what this solves
+- **Solves** the first mod's blocker #1 (`first-mod-completion-gaps.md`: "Originals have no survival path"): the storyline **is** the survival path.
+- **Amends D438** (player Originals admin-made in the first mod) → **[ST-105]**.
+- **Amends D69/D97** (hybrid bloods "by any in-world means", hybrid-making from day one). The built hybrid chain works today without a storyline → **[ST-103]** keeps both rules true: the storyline opens by itself when the canon method starts, so force and theft still count as steps (D442), but nobody becomes a hybrid outside the chapter.
+- **Conflicts with D9** (tribrids are NPC-only: Hope is a tribrid by birth, and her vampire side is *Legacies*, which is excluded). Canon gives no method a player could follow → **[ST-104]**.
+- **Fits D43** (no unlock ladder for powers): gates here belong to storyline steps, not to powers.
+
+### 5.2 How "strong enough" works **[ST-101]**
+★ Mostly **the challenge itself is the gate**, not a number: a step asks you to win a contest against an old vampire, hold your own when Klaus tests you, or survive a full moon in the wild. A weak player can try, and usually loses. This matches the power model and contests [D26, D83], and refusals explain themselves without numbers [D84]. Only where canon implies it does a step also name a plain requirement ("only a wolf who has changed many times could survive this").
+
+### 5.3 Which chapters each kind can play
+
+| Kind | Chapters it can play |
+|---|---|
+| Human | Human (later also Hunter) |
+| Vampire | Vampire |
+| Werewolf | Werewolf |
+| Witch | Witch (with the witches update) |
+| Hybrid | Vampire + Werewolf + Hybrid |
+| Original (Enhanced) | Vampire + Original |
+| Original hybrid | Vampire + Werewolf + Hybrid + Original |
+| Upgraded Original | Vampire + Original + Upgraded (1.2) |
+| Heretic | Vampire + Witch + Heretic (with the witches update) |
+| Tribrid | Per ST-104 |
+
+Human-only chapters are closed while you are supernatural; after a true death you are human again and they open again.
+
+### 5.4 The transformation storylines (canon methods, D4)
+
+| Kind | Canon method the chapters follow | Built? | When |
+|---|---|---|---|
+| **Hybrid** | A triggered werewolf dies with Klaus's blood in their system and completes on the human doppelgänger's blood; on any other blood they bleed from the eyes and die *(TVD 3x01–3x05; L05 §9.1–9.2)* | Yes (`HybridRules`) | First mod |
+| **Original** (Enhanced, Alaric) | Esther's re-cast spell (Elena's blood in the bowl); killed with the white oak stake; completed on a witch's blood *(TVD 3x20; L04)* | No; D71/D438 | First mod per ST-105 |
+| **Original hybrid** (proposal, Klaus's own path) | A player **carrying the werewolf gene** becomes an Original through the spell. The wolf side is bound by a witch with a moonstone soaked in their blood *(TO 5x05)*. It is freed by the sacrifice at a full moon: a werewolf, a vampire, then the human doppelgänger, with a witch channelling the moon through the moonstone *(TVD 2x19–2x21; L05 §8)*. The player then changes, weak during the change *(TVD 2x21)* | No; this replaces the open "canon method" item for player Original hybrids (`first-mod-completion-gaps.md` §5) | First mod (D436 scope) |
+| **Heretic** | A siphoner dies with vampire blood and completes the transition *(TVD 6x18, 6x22, 7x03)* | No | Witches update |
+| **Upgraded Original** | A vampire drinks Lucien's serum and dies *(TO 3x17, 3x21–3x22)* | No | 1.2 |
+| **Tribrid** | By birth only (Hope) | — | ST-104 |
+
+The Original hybrid storyline is a good endgame: it needs a hidden werewolf birthright, a long Original chapter, a witch, the moonstone, the doppelgänger and three sacrifices at a full moon. Other players can stop it during the change, which is the canon weak point *(TVD 2x19, 2x21)*.
+
+### 5.5 After a true death **[ST-102]**
+You keep the chapters and their progress [D446]. A transformation you had finished (you were an Original, then truly died) is not undone in the record, but you are human now. ★ To become that kind again you **repeat only its final steps** (the ritual itself) once you are strong enough and the right species again; the earlier steps stay done. World caps still apply (player Originals are capped per world [D81]).
+
+### 5.6 Choices
+- **[ST-101] How strength gates a step:** ★ *The challenge itself, a plain requirement only where canon implies one* · *A minimum age or maturity on every hard step* · *Both on every step*
+- **[ST-102] Becoming a kind again after a true death:** ★ *Repeat only the final steps* · *Repeat the whole storyline* · *Never again in that world*
+- **[ST-103] Hybrids and the storyline (D69/D97):** ★ *The storyline opens by itself when the canon method starts; force and theft count as steps* · *Klaus's blood can only be had inside the storyline*
+- **[ST-104] Tribrids (D9: NPC only, Legacies excluded):** ★ *Keep NPC only* · *A storyline exception for players (needs an invented method)*
+- **[ST-105] Originals in the first mod (D438: admin-made):** ★ *Build the Original storyline for the first mod; it is the survival path blocker #1 needs* · *Keep admin-made until the witches update*
+- **[ST-106] Players turned by a player sire** (a player Original hybrid's army, §3): ★ *Being turned opens the hybrid storyline at its "Sired" chapter* · *Only the NPC Klaus's storyline makes hybrids*
+
+---
+
+## 6. Fit with D436 (finish the first mod first)
 
 | Part | First mod | Later |
 |---|---|---|
 | D441 title, the Journey screen, Log, Knowledge | ✔ (the Journal exists; first-join blocker #6 in `first-mod-completion-gaps.md`) | |
 | Chapter engine and the §1.6 chapters | ✔ (they make every becoming path discoverable without commands) | Chapters with new NPCs and places (M3f) |
 | Living tasks from systems that exist (witness, line, pack, bond) | ✔ | |
+| Transformation storylines (§5): hybrid, Original, Original hybrid | ✔ (they are the survival paths for three of the five kinds) | Heretic, Upgraded Original |
 | Hunters (§2) | User's call: a new NPC, but it is the counter that the human side of the five kinds is missing | |
 | The army (§3) | ✔ for player hybrids and orders; NPC hybrids per AR-101 | Pack camps |
 
 ---
 
-## 6. Claude decides (engineering, D50)
+## 7. Claude decides (engineering, D50)
 Shown for transparency; the user can still object.
 - **Chapters are data** (JSON in the mod's data folder, like vanilla advancements but in TVDU's own system, D440): steps, triggers, conditions (path, species, birthright woken), rewards, unlocks. Writing a chapter is content work, not code.
 - **Triggers** come from events that already exist: `FeedTargetEvent`, `VampireActEvent`, `WerewolfActEvent`, `ChangeRewardEvent`, `TrueFaceEvent`, `LineDeathEvent`, witness events, items obtained, places reached, moon phases. The engine lives in core; species mods only post events (no cross-imports).
@@ -268,7 +332,7 @@ Shown for transparency; the user can still object.
 
 ---
 
-## 7. All choices (★ = recommendation)
+## 8. All choices (★ = recommendation)
 
 | ID | Question | ★ |
 |---|---|---|
@@ -297,3 +361,9 @@ Shown for transparency; the user can still object.
 | WC-103 | A hunter's trail goes cold | After about 2 real weeks away; not forgotten (· never · after a fixed time, then forgotten) |
 | WC-104 | Burning other players' builds | NPC villages only; vanilla fire as the server allows (· a server setting, off by default · always) |
 | WC-105 | The Log on a true death | Archived as a "Past life" (· deleted, the user's first idea) |
+| ST-101 | How strength gates a step | The challenge itself; a plain requirement only where canon implies one |
+| ST-102 | Becoming a kind again after a true death | Repeat only the final steps |
+| ST-103 | Hybrids and the storyline (D69/D97) | The storyline opens when the canon method starts |
+| ST-104 | Tribrids (D9) | Keep NPC only |
+| ST-105 | Originals in the first mod (D438) | Build the Original storyline now |
+| ST-106 | Players turned by a player sire | Opens the hybrid storyline at "Sired" |
